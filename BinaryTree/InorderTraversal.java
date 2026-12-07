@@ -1,5 +1,6 @@
-import java.util.*;
+
 package BinaryTree;
+import java.util.*;
 
 class TreeNode{
   int val;
